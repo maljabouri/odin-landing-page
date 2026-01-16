@@ -65,7 +65,7 @@ ul {
 
 .description-right {
   width: 40%;
-  background-color: grey;
+  background-color: rgb(109, 109, 109);
   align-self: stretch;
   display: flex;
   align-items: center;
@@ -166,4 +166,12 @@ li {
 
 .cta-button {
   border: 3px solid white;
+}
+
+.footer {
+  background-color: #1F2937;
+  text-align: center;
+  color: #F9FAF8;
+  font-size: 20px;
+  padding: 35px;
 }
