@@ -101,7 +101,7 @@ button {
 
 .info-boxes {
   display: flex;
-  justify-items: center;
+  justify-items: space-between;
 }
 
 .box {
@@ -122,6 +122,11 @@ li {
 
 .box-text {
   color: #1F2937;
+  width: 150px;
+}
+
+.ul-box {
+  gap: 3rem;
 }
 
 .quote {
@@ -175,3 +180,4 @@ li {
   font-size: 20px;
   padding: 35px;
 }
+
